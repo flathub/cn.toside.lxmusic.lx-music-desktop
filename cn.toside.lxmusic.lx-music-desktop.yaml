@@ -35,8 +35,8 @@ modules:
     sources:
       - type: file
         only-arches: [x86_64]
-        url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop_2.12.7_amd64.deb
-        sha256: f2f1e55adc535e4da02242ab862558624150f7dab5f29ea72eeaa7e285dc5be4
+        url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.8/lx-music-desktop_2.12.8_amd64.deb
+        sha256: f31037a731319e9894aa093abdcc15a5a0dda1954eb026672a06913b2bcf9e39
         x-checker-data:
           type: json
           url: https://api.github.com/repos/lyswhut/lx-music-desktop/releases/latest
@@ -47,8 +47,8 @@ modules:
           timestamp-query: .published_at
       - type: file
         only-arches: [aarch64]
-        url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop_2.12.7_arm64.deb
-        sha256: 4e008fc99de17c530214ccd53618b4daeccfdc51e6eb4eaa05862adc6234f6a0
+        url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.8/lx-music-desktop_2.12.8_arm64.deb
+        sha256: 5188b6cbea236a90c485ad6b4d5ab34e3198ca1e2c61cb9e05208b8722b2fee8
         x-checker-data:
           type: json
           url: https://api.github.com/repos/lyswhut/lx-music-desktop/releases/latest
