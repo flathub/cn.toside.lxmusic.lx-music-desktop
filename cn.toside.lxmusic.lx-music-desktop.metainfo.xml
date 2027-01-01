@@ -32,9 +32,13 @@
     <category>Music</category>
   </categories>
   <releases>
+    <release version="2.12.8" date="2027-01-01">
+      <url type="details">https://github.com/lyswhut/lx-music-desktop/releases/tag/v2.12.8</url>
+      <description></description>
+    </release>
     <release version="2.12.7" date="2026-11-28">
       <url type="details">https://github.com/lyswhut/lx-music-desktop/releases/tag/v2.12.7</url>
-      <description></description>
+      <description/>
     </release>
     <release version="2.12.6" date="2026-09-19">
       <description/>
